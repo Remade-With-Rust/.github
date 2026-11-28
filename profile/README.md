@@ -32,7 +32,7 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 > [RAG Converter](https://ragconverter.com) is a browser based, completely local AI tool deploying Mercury and Carmenta to do local,
 > realtime conversion of business documents to RAG data. API built for businesses to make emails, pdf, images, and videos available to AI.
 
-> Build the new internet with our <a href="https://drive.google.com/drive/folders/1VjvP1zSJWH1DmkTqL1qEPt3OM8Ub8jPX?usp=drive_link">AI skills for Rust</a>. Create on any platform with security by design.
+> Your AI can build the new internet with our <a href="https://github.com/Remade-With-Rust/building-the-new-internet">AI skills for Rust</a>. Create on any platform with security by design.
 
 ---
 
