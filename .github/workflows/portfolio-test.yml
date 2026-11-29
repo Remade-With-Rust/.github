@@ -99,7 +99,13 @@ jobs:
           TARGETS: ${{ inputs.target }}
         run: |
           set -euo pipefail
-          lock="${RUSTUP_HOME:-$HOME/.rustup}/.portfolio-toolchain.lock"
+          # The runner service's PATH has no ~/.cargo/bin (the action used to add
+          # it), and HOME can be overridden per job, so find the real home.
+          home="$(getent passwd "$(id -un)" | cut -d: -f6)"
+          bin="${CARGO_HOME:-$home/.cargo}/bin"
+          export PATH="$bin:$PATH"
+          echo "$bin" >> "$GITHUB_PATH"
+          lock="${RUSTUP_HOME:-$home/.rustup}/.portfolio-toolchain.lock"
           (
             flock -w 600 9
             if ! rustup toolchain list | grep -q "^${TC}[-(]"; then
