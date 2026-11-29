@@ -79,10 +79,36 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Toolchain
+        if: inputs.runs-on != 'self-hosted'
         uses: dtolnay/rust-toolchain@master
         with:
           toolchain: ${{ inputs.toolchain }}
           targets: ${{ inputs.target }}
+
+      # The self-hosted runners share one ~/.rustup. Updating a toolchain in
+      # place swaps its files out from under any other job compiling with it at
+      # that moment -- rustc and build scripts then fail as "never executed" /
+      # "No such file or directory" -- so here a toolchain is installed only if
+      # it is missing, under a lock, and never updated mid-flight. Updating
+      # stable is a maintenance step for when the runners are idle.
+      - name: Toolchain (self-hosted, shared rustup)
+        if: inputs.runs-on == 'self-hosted'
+        shell: bash
+        env:
+          TC: ${{ inputs.toolchain }}
+          TARGETS: ${{ inputs.target }}
+        run: |
+          set -euo pipefail
+          lock="${RUSTUP_HOME:-$HOME/.rustup}/.portfolio-toolchain.lock"
+          (
+            flock -w 600 9
+            if ! rustup toolchain list | grep -q "^${TC}[-(]"; then
+              rustup toolchain install "$TC" --profile minimal --component clippy,rustfmt --no-self-update
+            fi
+            for t in $TARGETS; do rustup target add --toolchain "$TC" "$t"; done
+          ) 9>"$lock"
+          echo "RUSTUP_TOOLCHAIN=$TC" >> "$GITHUB_ENV"
+          rustup run "$TC" rustc -vV | head -2
 
       - uses: Swatinem/rust-cache@v2
         with:
