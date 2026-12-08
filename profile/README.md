@@ -21,7 +21,7 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 
 ---
 
-## In The Wild with 1,627,840 Active Installs
+## In The Wild with 1,665,402 Active Installs
 
 > [MATA Network](https://mata.network) runs Disco Party, a sovereign distributed cloud and digital freedom
 > toolkit that gives people ownership of, and access to, their own data.
@@ -42,7 +42,6 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 > **A memory-safe, ground-up Rust rebuild of FFmpeg: the same `ffmpeg` / `ffprobe` commands, or the same engine as a library.**
 
 * **Coverage:** decode, encode, transcode, mux and probe audio, video and images. A reimplementation, not a fork; none of FFmpeg's code is used.
-* **Conformance:** VP9 315/315 libvpx vectors and HEVC 147/147 JCT-VC streams bit-exact; H.264 35/35 bit-exact; MP3 bit-exact against FFmpeg; AAC within 1 LSB on all 83 non-USAC ISO streams. Decoders are fuzzed and fed damaged files in CI.
 * **Speed:** AAC encode 3.2–7.9× and PNG decode 2.6–2.9× faster than FFmpeg; Opus encode 1.5–1.6× faster than libopus at quality parity. Every speed-up is gated against the code it replaces.
 * **Codecs on crates.io:** [`rusty_h265`](https://crates.io/crates/rusty_h265), [`rusty_vp9`](https://crates.io/crates/rusty_vp9), [`rusty_aac`](https://crates.io/crates/rusty_aac), [`rusty_mp3`](https://crates.io/crates/rusty_mp3), [`rusty-opus`](https://crates.io/crates/rusty-opus), [`rusty_flac`](https://crates.io/crates/rusty_flac), [`rusty_webp`](https://crates.io/crates/rusty_webp), [`rusty_gif`](https://crates.io/crates/rusty_gif) and more.
 * **License:** Apache-2.0, no copyleft anywhere in the tree.
