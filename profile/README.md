@@ -21,7 +21,7 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 
 ---
 
-## In The Wild with 1,665,402 Active Installs
+## In The Wild with 1,780,394 Active Installs
 
 > [MATA Network](https://mata.network) runs Disco Party, a sovereign distributed cloud and digital freedom
 > toolkit that gives people ownership of, and access to, their own data.
