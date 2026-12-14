@@ -38,15 +38,17 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 
 ## Key Projects
 
-### [FFmpeg_rs](https://github.com/Remade-With-Rust/remade_ffmpeg_rs)
+### Media - Fastest encoders and decoders on Earth
+
+#### [FFmpeg_rs](https://github.com/Remade-With-Rust/remade_ffmpeg_rs)
 > **A memory-safe, ground-up Rust rebuild of FFmpeg: the same `ffmpeg` / `ffprobe` commands, or the same engine as a library.**
 
 * **Coverage:** decode, encode, transcode, mux and probe audio, video and images. A reimplementation, not a fork; none of FFmpeg's code is used.
 * **Speed:** AAC encode 3.2–7.9× and PNG decode 2.6–2.9× faster than FFmpeg; Opus encode 1.5–1.6× faster than libopus at quality parity. Every speed-up is gated against the code it replaces.
-* **Codecs on crates.io:** [`rusty_h265`](https://crates.io/crates/rusty_h265), [`rusty_vp9`](https://crates.io/crates/rusty_vp9), [`rusty_aac`](https://crates.io/crates/rusty_aac), [`rusty_mp3`](https://crates.io/crates/rusty_mp3), [`rusty-opus`](https://crates.io/crates/rusty-opus), [`rusty_flac`](https://crates.io/crates/rusty_flac), [`rusty_webp`](https://crates.io/crates/rusty_webp), [`rusty_gif`](https://crates.io/crates/rusty_gif) and more.
+* **Codecs on crates.io:** `rusty_h265`, `rusty_vp9`, `rusty_aac`, `rusty_mp3`, `rusty-opus`, `rusty_flac`, `rusty_webp`, `rusty_gif` and more.
 * **License:** Apache-2.0, no copyleft anywhere in the tree.
 
-### [rusty_nvenc](https://github.com/Remade-With-Rust/remade_ffmpeg_rs/tree/main/crates/rusty_nvenc) (GPU encoding)
+#### [rusty_nvenc](https://github.com/Remade-With-Rust/remade_ffmpeg_rs/tree/main/crates/rusty_nvenc) (GPU encoding)
 > **NVIDIA NVENC hardware encoding from pure Rust: no C headers, no `bindgen`, no `-sys` crate, no C toolchain.**
 
 * **Codecs:** H.264, HEVC (Main and Main 10) and AV1 (8- and 10-bit), on Linux.
@@ -54,41 +56,83 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 * **Speed:** 1.27–1.41× faster than FFmpeg at 1080p with 34–45% less CPU, from the same NVIDIA silicon.
 * **License:** Apache-2.0. On [crates.io](https://crates.io/crates/rusty_nvenc).
 
-### [FFAI](https://github.com/Remade-With-Rust/ffai)
+### AI - We don't make AI, we make AI better
+
+#### [FFAI](https://github.com/Remade-With-Rust/ffai)
 > **A pure-Rust, local-first equivalent of FFmpeg built for AI media pipelines.**
 
 * **Focus:** encoding, decoding and transforming media for AI workloads, memory-safe and free of C dependencies. Pre-release.
+* Speech recognition (ASR), text-to-speech (TTS), OCR, vision-language models, ternary LLMs, and object detection — libraries first, one binary on top, engines swappable by name. Compiles to WebAssembly.
 
-### [Janus: rusty_esp, ESP32 remade in Rust](https://github.com/Remade-With-Rust/rusty_esp_arduino)
+#### [Emptyhand](https://github.com/Remade-With-Rust/emptyhand)
+> **The last AI harness you will ever need.**
+
+* One bash tool (timeout set by the model), one short system prompt, one binary. The model manages its own context via a transcript file. Pure Rust, MIT, no sandbox by design.
+
+### Smart Home - Devices that don't send data to strangers
+
+#### [Janus: rusty_esp, ESP32 remade in Rust](https://github.com/Remade-With-Rust/rusty_esp_arduino)
 > **The Espressif ESP32 / Arduino portfolio remade as memory-safe Rust packages, so a home's devices belong to its home computer, not to a vendor cloud.**
 
-* **Packages:** nine, with one dependency direction: [`core`](https://github.com/Remade-With-Rust/rusty_esp_core), [`dsp`](https://github.com/Remade-With-Rust/rusty_esp_dsp), [`image`](https://github.com/Remade-With-Rust/rusty_esp_image), [`video`](https://github.com/Remade-With-Rust/rusty_esp_video), [`audio`](https://github.com/Remade-With-Rust/rusty_esp_audio), [`signal`](https://github.com/Remade-With-Rust/rusty_esp_signal), [`mid`](https://github.com/Remade-With-Rust/rusty_esp_mid), [`iroh`](https://github.com/Remade-With-Rust/rusty_esp_iroh) and [`arduino`](https://github.com/Remade-With-Rust/rusty_esp_arduino). Pure Rust, no C in the application image.
+* **Packages:** nine, with one dependency direction: `core`, `dsp`, `image`, `video`, `audio`, `signal`, `mid`, `iroh` and `arduino`. Pure Rust, no C in the application image.
 * **MATA Home Computer:** a device mints its own `did:mata`, keeps the key in encrypted NVS, and is adopted by a signed grant. No vendor cloud, no claiming service, no account.
 * **License:** MIT / Apache-2.0. Version 0.1 is on [crates.io](https://crates.io/search?q=rusty_esp).
 
-### [Kairos: rusty_rtos, FreeRTOS remade in Rust](https://github.com/Remade-With-Rust/kairos)
+### Gaming - Entire studio for better gaming
+
+#### [Starfire](https://github.com/Remade-With-Rust/starfire) and [Comet](https://github.com/Remade-With-Rust/comet): local game streaming
+> **A native Rust GameStream client, compatible with Sunshine.**
+
+* **Focus:** low-latency PC game streaming on Windows and macOS.
+* Comet is the pure-Rust Sunshine host implementation; together they deliver sub-ms capture/encode and decode performance.
+
+#### [rusty_dds](https://github.com/Remade-With-Rust/rusty_dds)
+> **Pure-Rust DDS texture toolkit — container, decode, encode, and GPU upload plans.**
+
+* Built for game asset pipelines. No C/C++ DirectXTex stack. MIT.
+
+#### [rusty_zlib](https://github.com/Remade-With-Rust/rusty_zlib)
+> **Pure-Rust alternative to zlib, designed for edge and constrained environments.**
+
+* Lightweight compression for game assets and streaming with no C dependencies.
+
+#### [rusty_raster](https://lib.rs/crates/rusty_raster)
+> **Pure-Rust 2D rasteriser with a tiny-skia-shaped API.**
+
+* Anti-aliased fill/stroke, gradients, blend modes, masks, and pixmap drawing. Hardened, dependency-free fork of tiny-skia.
+
+#### [rusty_mp3](https://crates.io/crates/rusty_mp3) / [rusty-opus](https://github.com/Remade-With-Rust/rusty-opus)
+> **Pure-Rust MP3 and Opus codecs.**
+
+* Fast, conformant audio encode/decode for games and streaming. No C, no FFI. Part of the remade_ffmpeg ecosystem.
+
+#### [rusty_alloc](https://github.com/Remade-With-Rust/rusty_alloc)
+> **Pure-Rust unified allocator (mimalloc remake) for hitch reduction.**
+
+* Consistent, low-latency allocations across Linux, Windows, macOS, wasm, and bare-metal. Reduces frame-time spikes in games and real-time workloads. MIT.
+
+### Robotics - Own your robotics
+
+#### [Kairos: rusty_rtos, FreeRTOS remade in Rust](https://github.com/Remade-With-Rust/kairos)
 > **FreeRTOS remade in Rust, proved line by line against the C kernel's own execution trace.**
 
 * **Scope:** the scheduler and its IPC (tasks, queues, semaphores, priority-inheriting mutexes, timers, event groups, stream buffers) as a pure state machine over a `Port` seam. Generational handles, never pointers.
 * **MATA Home Computer:** the bare-metal half. A sensor too small for ESP-IDF runs the Janus `no_std` packages on Kairos behind an iroh bridge, and still has a DID, signed frames and an owner.
 * **License:** MIT / Apache-2.0. On [crates.io](https://crates.io/search?q=rusty_rtos).
 
-### [MID: MATA sovereign identity](https://github.com/Remade-With-Rust/mid)
+### Identity & Memory - Post-Quantum Ready
+
+#### [MID: MATA sovereign identity](https://github.com/Remade-With-Rust/mid)
 > **Permissionless, self-issued digital identity and single sign-on for Rust.**
 
 * **Focus:** sign-in tokens are verified locally, with no infrastructure calls.
 * **License:** MIT / Apache-2.0.
 
-### [SpaceDB: MATA distributed database](https://github.com/Remade-With-Rust/spacedb)
+#### [SpaceDB: MATA distributed database](https://github.com/Remade-With-Rust/spacedb)
 > **A local-first, CRDT-native, mesh-replicated database built for a world without data centers.**
 
 * **Focus:** concurrent, distributed storage that runs on the edge or locally, with or without a cloud connection.
 * **License:** Apache-2.0.
-
-### [Starfire](https://github.com/Remade-With-Rust/starfire) and [Comet](https://github.com/Remade-With-Rust/comet): local game streaming
-> **A native Rust GameStream client, compatible with Sunshine.**
-
-* **Focus:** low-latency PC game streaming on Windows and macOS.
 
 ---
 
