@@ -14,7 +14,7 @@
 
 ## Core Mission
 
-Remake the internet in Rust and eliminate an entire network attack surface.
+Remake the internet with people in mind. A ground up overhaul of the internet to be human centric.
 
 Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 
