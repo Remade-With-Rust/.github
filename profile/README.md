@@ -77,6 +77,16 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 
 * One binary, OpenAI's chat-completions API, your GGUF file. Streaming, tool calls that cannot be malformed, JSON-schema output, many chats at once, and every batched reply identical to the same reply generated alone. No C toolchain, no Python, no CUDA toolkit: the GPU driver is loaded at run time and the kernels are compiled in.
 
+#### BYOM (Bring Your Own Model)
+> **Run any model locally, Emptyhand gives the model control and Mylodon runs on CUDA/VULKAN**
+
+* Its a simple description
+
+#### [Disco Party (distributed cloud)](https://mata.network/disco-party)
+> **The most trusted distributed cloud on earth**
+
+* MATA built a distributed cloud around digital freedom tools that are meant to provide trust, incentive, and security by default.
+
 ### Smart Home - Devices that don't send data to strangers
 
 #### [Janus: rusty_esp, ESP32 remade in Rust](https://github.com/Remade-With-Rust/rusty_esp_arduino)
