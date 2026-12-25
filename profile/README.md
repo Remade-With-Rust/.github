@@ -73,7 +73,7 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 * One bash tool (timeout set by the model), one short system prompt, one binary. The model manages its own context via a transcript file. Pure Rust, MIT, no sandbox by design.
 
 #### [Mylodon](https://github.com/Remade-With-Rust/mylodon)
-> **Slowest Sloth on Earth. A GGUF model server for NVIDIA/Vulkan GPUs.**
+> **Slowest Sloth on Earth. A GGUF inference model server for NVIDIA/Vulkan GPUs.**
 
 * One binary, OpenAI's chat-completions API, your GGUF file. Streaming, tool calls that cannot be malformed, JSON-schema output, many chats at once, and every batched reply identical to the same reply generated alone. No C toolchain, no Python, no CUDA toolkit: the GPU driver is loaded at run time and the kernels are compiled in.
 
