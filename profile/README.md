@@ -85,7 +85,7 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 #### [Disco Party (distributed cloud)](https://mata.network/disco-party)
 > **The most trusted distributed cloud on earth**
 
-* MATA built a distributed cloud around digital freedom tools that are meant to provide trust, incentive, and security by default.
+* MATA built a distributed cloud around digital freedom tools that provide trust, incentive, and security by default.
 
 ### Smart Home - Devices that don't send data to strangers
 
