@@ -71,12 +71,6 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 * The format crate under FFAI's Minerva engine: absmean quantisation, `I2_S` packing, a strict GGUF reader, and the integer kernels every faster SIMD or GPU kernel is checked against. Unpacking and repacking Microsoft's `bitnet-b1.58-2B-4T-gguf` reproduces its bytes. No dependencies, no `unsafe`.
 * **License:** MIT / Apache-2.0. On [crates.io](https://crates.io/crates/rusty_ternary).
 
-#### [rusty_csv](https://github.com/Remade-With-Rust/rusty_csv)
-> **Byte-level RFC 4180 CSV reader: borrowed fields, bounded on hostile input, 1.3–2× the `csv` crate.**
-
-* Encoding detection, delimiter sniffing, field quoting and optional gzip / Zstandard input. No `unsafe`, no C, builds for wasm32.
-* **License:** MIT / Apache-2.0. On [crates.io](https://crates.io/crates/rusty_csv).
-
 #### Harness + Inference + Model + Distributed Cloud = Sovereignty
 
 #### [Emptyhand](https://github.com/Remade-With-Rust/emptyhand)
