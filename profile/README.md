@@ -65,6 +65,18 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 * **Focus:** encoding, decoding and transforming media for AI workloads, memory-safe and free of C dependencies. Pre-release.
 * Speech recognition (ASR), text-to-speech (TTS), OCR, vision-language models, ternary LLMs, and object detection — libraries first, one binary on top, engines swappable by name. Compiles to WebAssembly.
 
+#### [rusty_ternary](https://github.com/Remade-With-Rust/rusty_ternary)
+> **Ternary (BitNet b1.58) model weights in pure Rust: quantise, pack, read and multiply.**
+
+* The format crate under FFAI's Minerva engine: absmean quantisation, `I2_S` packing, a strict GGUF reader, and the integer kernels every faster SIMD or GPU kernel is checked against. Unpacking and repacking Microsoft's `bitnet-b1.58-2B-4T-gguf` reproduces its bytes. No dependencies, no `unsafe`.
+* **License:** MIT / Apache-2.0. On [crates.io](https://crates.io/crates/rusty_ternary).
+
+#### [rusty_csv](https://github.com/Remade-With-Rust/rusty_csv)
+> **Byte-level RFC 4180 CSV reader: borrowed fields, bounded on hostile input, 1.3–2× the `csv` crate.**
+
+* Encoding detection, delimiter sniffing, field quoting and optional gzip / Zstandard input. No `unsafe`, no C, builds for wasm32.
+* **License:** MIT / Apache-2.0. On [crates.io](https://crates.io/crates/rusty_csv).
+
 #### Harness + Inference + Model + Distributed Cloud = Sovereignty
 
 #### [Emptyhand](https://github.com/Remade-With-Rust/emptyhand)
@@ -151,6 +163,12 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 
 * **Focus:** concurrent, distributed storage that runs on the edge or locally, with or without a cloud connection.
 * **License:** Apache-2.0.
+
+#### [rusty_wires: WireGuard in pure Rust](https://github.com/Remade-With-Rust/rusty_wires)
+> **WireGuard with post-quantum keys on by default, and no C in the build.**
+
+* **Status:** experimental. Byte-exact with wireguard-go on handshakes, cookies and packets, and live against the Linux kernel's WireGuard on x86-64 and two Arm routers. Being validated as the connection tool for the MATA WiFi ISP network.
+* **License:** MIT / Apache-2.0. On [crates.io](https://crates.io/crates/rusty_wires).
 
 ---
 
