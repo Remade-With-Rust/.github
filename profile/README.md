@@ -49,8 +49,8 @@ Media. Mind. Memory. Identity. Edge. Trust. AI. Robotics. Everything.
 * **Codecs on crates.io:** `rusty_h265`, `rusty_vp9`, `rusty_aac`, `rusty_mp3`, `rusty-opus`, `rusty_flac`, `rusty_webp`, `rusty_gif` and more.
 * **License:** Apache-2.0, no copyleft anywhere in the tree.
 
-#### [rusty_nvenc](https://github.com/Remade-With-Rust/remade_ffmpeg_rs/tree/main/crates/rusty_nvenc) (GPU encoding)
-> **NVIDIA NVENC hardware encoding from pure Rust: no C headers, no `bindgen`, no `-sys` crate, no C toolchain.**
+#### [rusty_nvenc](https://github.com/Remade-With-Rust/remade_ffmpeg_rs/tree/main/crates/rusty_nvenc) & [rusty_nvdec](https://crates.io/crates/rusty_nvdec) (GPU encoding & decoding)
+> **NVIDIA NVENC & NVDEC hardware encoding and decoding in pure Rust: no C headers, no `bindgen`, no `-sys` crate, no C toolchain.**
 
 * **Codecs:** H.264, HEVC (Main and Main 10) and AV1 (8- and 10-bit), on Linux.
 * **Compliance:** byte-identical to FFmpeg's `h264_nvenc`, `hevc_nvenc` and `av1_nvenc` on 42/42, 46/46 and 53/53 streams. Every driver failure is a typed error, never a panic.
