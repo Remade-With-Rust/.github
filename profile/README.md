@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Remade With Rust</h1>
   <p>In Rust We Trust</p>
-  <p>Built by <a href="https://mata.network">@matanetwork</a> to power an internet owned by you</p>
+  <p>Managed by the <a href="https://mata.network">@matanetwork</a> team to power an internet owned by you</p>
 </div>
 
 <p align="center">
